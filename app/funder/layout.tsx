@@ -65,7 +65,7 @@ function FunderLayoutContent({ children }: { children: React.ReactNode }) {
 
   if (status === "loading") {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-50">
+      <div className="min-h-dvh flex items-center justify-center bg-gray-50">
         <div className="text-center">
           <div className="inline-block h-12 w-12 animate-spin rounded-full border-4 border-emerald-500 border-t-transparent" />
           <p className="mt-4 text-gray-600">Loading...</p>
@@ -92,7 +92,7 @@ function FunderLayoutContent({ children }: { children: React.ReactNode }) {
         <nav className="funder-nav" aria-label="Funder navigation">
           {navItems.map((item) => {
             const active = pathname === item.href;
-            return <Link key={item.href} href={item.href} data-active={active} aria-current={active ? "page" : undefined}><span className="funder-nav-icon"><FunderIcon name={item.icon} /></span>{sidebarOpen ? <span className="funder-nav-label">{item.label}</span> : null}</Link>;
+            return <Link key={item.href} href={item.href} data-active={active} aria-current={active ? "page" : undefined}><span className="funder-nav-icon"><FunderIcon name={item.icon} /></span><span className="funder-nav-label">{item.label}</span></Link>;
           })}
         </nav>
         <div className="funder-actions">

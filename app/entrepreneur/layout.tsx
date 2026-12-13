@@ -48,7 +48,7 @@ function ImbewuMark() {
 
 function EntrepreneurLayoutContent({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
   const [alertsOpen, setAlertsOpen] = useState(false);
   const [notifications, setNotifications] = useState([
@@ -73,7 +73,7 @@ function EntrepreneurLayoutContent({ children }: { children: React.ReactNode }) 
             return (
               <Link key={item.href} href={item.href} data-active={isActive} aria-current={isActive ? "page" : undefined} title={item.label}>
                 <span className="entrepreneur-nav-icon"><WorkspaceIcon name={item.icon} /></span>
-                {sidebarOpen ? <span className="entrepreneur-nav-copy"><span className="entrepreneur-nav-label">{item.label}</span><small>{item.hint}</small></span> : null}
+                <span className="entrepreneur-nav-copy"><span className="entrepreneur-nav-label">{item.label}</span><small>{item.hint}</small></span>
               </Link>
             );
           })}

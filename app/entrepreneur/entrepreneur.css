@@ -14,7 +14,7 @@
 }
 
 .entrepreneur-shell {
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   color: var(--e-ink);
   background:
@@ -56,10 +56,10 @@
 
 .entrepreneur-sidebar {
   width: 18rem;
-  min-height: calc(100vh - 2rem);
+
   margin: 1rem;
   position: fixed;
-  inset: 0 auto 1rem 0;
+  inset: 0 auto 0 0;
   z-index: 5;
   border: 1px solid rgba(255,255,255,.66);
   border-radius: 2rem;
@@ -93,8 +93,37 @@
 .entrepreneur-nav a { display:flex; align-items:center; gap:.78rem; min-height:3.1rem; padding:.75rem .9rem; border-radius:1.1rem; color:rgba(238,250,255,.78); text-decoration:none; transition:transform .2s ease, background .2s ease, color .2s ease; }
 .entrepreneur-nav a:hover { transform: translateX(4px); background:rgba(255,255,255,.12); color:white; }
 .entrepreneur-nav a[data-active="true"] { background:linear-gradient(135deg, rgba(255,255,255,.24), rgba(21,199,239,.18)); color:white; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18), 0 14px 30px rgba(0,0,0,.14); }
-.entrepreneur-nav-icon { width:2rem; height:2rem; border-radius:.85rem; display:grid; place-items:center; background:rgba(255,255,255,.12); }
+.entrepreneur-nav-icon { flex:0 0 2rem; width:2rem; height:2rem; aspect-ratio:1; align-self:center; border-radius:.85rem; display:grid; place-items:center; background:rgba(255,255,255,.12); line-height:0; }
 .entrepreneur-nav-label { font-weight:800; font-size:.95rem; }
+
+.entrepreneur-logo,
+.entrepreneur-nav-icon,
+.entrepreneur-logout,
+.entrepreneur-collapse {
+  align-items: center;
+}
+
+.entrepreneur-logo,
+.entrepreneur-nav-icon {
+  align-self: center;
+}
+
+.entrepreneur-logo svg,
+.entrepreneur-nav-icon svg,
+.entrepreneur-logout svg,
+.entrepreneur-collapse svg {
+  flex: 0 0 auto;
+  display: block;
+}
+
+.entrepreneur-sidebar-collapsed .entrepreneur-nav a {
+  justify-content: center;
+  padding-inline: .5rem;
+}
+
+.entrepreneur-sidebar-collapsed .entrepreneur-nav-copy {
+  display: none;
+}
 
 .entrepreneur-user { margin: .9rem; padding: .9rem; border-radius:1.25rem; background:rgba(255,255,255,.12); color:white; display:flex; gap:.75rem; align-items:center; }
 .entrepreneur-avatar { width:2.5rem; height:2.5rem; border-radius:999px; display:grid; place-items:center; background:linear-gradient(135deg, #fff, #bfffea); color:var(--e-blue-900); font-weight:900; }
@@ -102,9 +131,23 @@
 .entrepreneur-user small { color:rgba(236,253,245,.72); }
 .entrepreneur-collapse { margin:.2rem .9rem 1rem; border:0; border-radius:1rem; padding:.8rem; cursor:pointer; color:#eaffff; background:rgba(255,255,255,.1); font-weight:800; }
 
-.entrepreneur-main { width:100%; margin-left:20rem; padding:1.5rem; position:relative; z-index:1; overflow:visible; transition:margin-left .28s ease; }
-.entrepreneur-main-collapsed { margin-left:8.25rem; }
-.entrepreneur-page { max-width:1480px; margin:0 auto; padding: .5rem 0 3rem; }
+.entrepreneur-main {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  margin-left: 0;
+  padding: 1.5rem 1.5rem 1.5rem 21.5rem;
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+  transition: padding-left .28s ease;
+}
+
+.entrepreneur-main-collapsed {
+  padding-left: 9.75rem;
+}
+.entrepreneur-page { width:100%; max-width:1480px; margin:0 auto; padding: .5rem 0 3rem; }
 
 .entrepreneur-hero { position:relative; overflow:hidden; border:1px solid rgba(255,255,255,.72); border-radius:2rem; padding:clamp(1.4rem,3vw,2.6rem); background:linear-gradient(135deg, rgba(255,255,255,.82), rgba(232,249,255,.66)); box-shadow:0 24px 70px rgba(8,38,90,.12); backdrop-filter:blur(20px) saturate(150%); display:flex; justify-content:space-between; gap:1rem; align-items:center; margin-bottom:1.25rem; }
 .entrepreneur-hero::after { content:""; position:absolute; width:22rem; height:22rem; right:-7rem; top:-9rem; border-radius:999px; background:radial-gradient(circle, rgba(21,199,239,.33), rgba(20,215,154,.22), transparent 70%); animation:entrepreneur-float 7s ease-in-out infinite alternate; }
@@ -178,7 +221,7 @@
 .entrepreneur-funds-summary small { display:block; color:rgba(238,255,252,.58); font-weight:700; line-height:1.35; }
 .entrepreneur-funds-desk strong { color:var(--e-mint); font-size:1rem; }
 
-.storefront-preview-shell { display:grid; gap:1rem; max-width:1480px; margin:0 auto; color:var(--e-blue-950); }
+.storefront-preview-shell { display:grid; gap:1rem; width:100%; max-width:1480px; margin:0 auto; color:var(--e-blue-950); }
 .storefront-preview-toolbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.65rem .75rem .65rem 1rem; border:1px solid rgba(255,255,255,.76); border-radius:1.1rem; background:rgba(255,255,255,.62); box-shadow:0 12px 35px rgba(8,38,90,.08); color:var(--e-muted); font-size:.84rem; font-weight:800; }
 .storefront-preview-toolbar div { display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; }
 .storefront-preview-toolbar strong { color:var(--e-blue-950); }
@@ -236,7 +279,12 @@
   .entrepreneur-nav { padding:.4rem; flex-direction:row; overflow-x:auto; }
   .entrepreneur-nav a { min-width:max-content; min-height:2.9rem; }
   .entrepreneur-nav-label { font-size:.82rem; }
-  .entrepreneur-main, .entrepreneur-main-collapsed { margin-left:0; padding:1rem; }
+  .entrepreneur-main, .entrepreneur-main-collapsed {
+    flex: 1 1 auto;
+    width: 100%;
+    margin-left: 0;
+    padding: 1rem;
+  }
   .entrepreneur-hero { flex-direction:column; align-items:flex-start; }
   .entrepreneur-hero-actions { justify-content:flex-start; }
   .entrepreneur-grid-2, .entrepreneur-grid-3, .entrepreneur-grid-4 { grid-template-columns:1fr; }
@@ -251,6 +299,15 @@
 }
 
 @media (max-width: 620px) {
+  .entrepreneur-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .entrepreneur-pill {
+    align-self: flex-start;
+  }
+
   .storefront-preview-toolbar { align-items:flex-start; flex-direction:column; }
   .storefront-preview-toolbar .entrepreneur-button-secondary { width:100%; text-align:center; }
   .storefront-preview-hero { min-height:35rem; }
@@ -1234,7 +1291,7 @@
 
 .assistant-chat.live-chat {
   min-height: 46rem;
-  height: calc(100vh - 16rem);
+  height: calc(100dvh - 16rem);
   max-height: 52rem;
   padding: 0;
   gap: 0;
@@ -1729,6 +1786,41 @@
 .entrepreneur-shell[data-theme="dark"] .entrepreneur-alert-empty { color: #b8d4e4; }
 .entrepreneur-shell[data-theme="dark"] .entrepreneur-alert-item { background: rgba(8, 42, 66, .86); border-color: rgba(124,246,200,.22); }
 
+.entrepreneur-shell[data-theme="dark"] .retail-reminder,
+.entrepreneur-shell[data-theme="dark"] .registration-modal,
+.entrepreneur-shell[data-theme="dark"] .payment-lines > div,
+.entrepreneur-shell[data-theme="dark"] .entrepreneur-message-experience .chat-thread,
+.entrepreneur-shell[data-theme="dark"] .entrepreneur-message-experience .assistant-bubble,
+.entrepreneur-shell[data-theme="dark"] .entrepreneur-message-experience .quick-prompts button,
+.entrepreneur-shell[data-theme="dark"] .entrepreneur-alert-popover {
+  background: linear-gradient(145deg, rgba(13, 42, 54, .96), rgba(6, 24, 34, .94));
+  border-color: rgba(127, 255, 202, .24);
+  color: var(--e-ink);
+  box-shadow: 0 20px 54px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+
+.entrepreneur-shell[data-theme="dark"] .retail-reminder strong,
+.entrepreneur-shell[data-theme="dark"] .registration-modal h2,
+.entrepreneur-shell[data-theme="dark"] .registration-modal h3,
+.entrepreneur-shell[data-theme="dark"] .payment-lines strong,
+.entrepreneur-shell[data-theme="dark"] .entrepreneur-message-experience .assistant-bubble strong {
+  color: var(--e-ink);
+}
+
+.entrepreneur-shell[data-theme="dark"] .retail-reminder p,
+.entrepreneur-shell[data-theme="dark"] .registration-modal p,
+.entrepreneur-shell[data-theme="dark"] .payment-lines span,
+.entrepreneur-shell[data-theme="dark"] .registration-modal small {
+  color: var(--e-muted);
+}
+
+.entrepreneur-shell[data-theme="dark"] .profile-upload-button {
+  background: rgba(12, 45, 54, .9);
+  border-color: var(--e-line);
+  color: var(--e-ink);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .28);
+}
+
 .entrepreneur-message-experience {
   grid-template-columns: minmax(0, 1.35fr) minmax(20rem, .65fr);
   gap: 1rem;
@@ -2042,5 +2134,144 @@
     position: relative;
     top: auto;
     z-index: 20;
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1366px) {
+  .entrepreneur-grid-3,
+  .entrepreneur-grid-4,
+  .entrepreneur-funds-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1180px) {
+  .entrepreneur-hero,
+  .entrepreneur-shelf-heading,
+  .storefront-preview-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .entrepreneur-hero-actions {
+    justify-content: flex-start;
+  }
+
+  .chat-page-grid,
+  .entrepreneur-deal-layout,
+  .entrepreneur-request-layout,
+  .entrepreneur-funds-card-main,
+  .storefront-preview-story {
+    grid-template-columns: 1fr;
+  }
+
+  .entrepreneur-funds-card-main {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .entrepreneur-funds-chart {
+    width: min(22rem, 100%);
+  }
+
+  .assistant-chat.live-chat {
+    height: auto;
+    max-height: none;
+    min-height: 34rem;
+  }
+}
+
+@media (max-width: 980px) {
+  .entrepreneur-shell {
+    padding-bottom: 5.9rem;
+  }
+
+  .entrepreneur-sidebar,
+  .entrepreneur-sidebar-collapsed {
+    position: fixed;
+    inset: auto .7rem calc(.7rem + env(safe-area-inset-bottom)) .7rem;
+    width: auto;
+    height: 4.9rem;
+    min-height: 0;
+    margin: 0;
+    padding: .35rem;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: .2rem;
+    border-radius: 1.55rem;
+    z-index: 140;
+    box-shadow: 0 20px 55px rgba(3, 18, 38, .28), 0 0 0 1px rgba(255,255,255,.12);
+  }
+
+  .entrepreneur-brand,
+  .entrepreneur-user,
+  .entrepreneur-sidebar-actions {
+    display: none;
+  }
+
+  .entrepreneur-nav {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: stretch;
+    gap: .2rem;
+    overflow: hidden;
+  }
+
+  .entrepreneur-nav a,
+  .entrepreneur-sidebar-collapsed .entrepreneur-nav a {
+    min-width: 0;
+    min-height: 4.1rem;
+    height: 100%;
+    padding: .35rem .2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .2rem;
+    border-radius: 1.15rem;
+    transform: none;
+  }
+
+  .entrepreneur-nav a[data-active="true"] {
+    background: linear-gradient(145deg, rgba(21,199,239,.25), rgba(20,215,154,.2));
+    box-shadow: inset 0 0 0 1px rgba(124,246,200,.3), 0 8px 18px rgba(0,0,0,.12);
+  }
+
+  .entrepreneur-nav-icon {
+    flex: 0 0 1.9rem;
+    width: 1.9rem;
+    height: 1.9rem;
+    border-radius: .72rem;
+  }
+
+  .entrepreneur-nav-copy,
+  .entrepreneur-sidebar-collapsed .entrepreneur-nav-copy {
+    display: block;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .entrepreneur-nav-label {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    color: currentColor;
+    font-size: .64rem;
+    line-height: 1.1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .entrepreneur-nav-copy small {
+    display: none;
+  }
+
+  .entrepreneur-main,
+  .entrepreneur-main-collapsed {
+    padding-bottom: 1rem;
   }
 }

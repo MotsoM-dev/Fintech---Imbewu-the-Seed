@@ -20,9 +20,10 @@
     var(--bg);
   color: var(--ink);
   display: grid;
-  min-height: 100vh;
+  min-height: 100dvh;
   overflow: hidden;
   padding: 30px;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   position: relative;
 }
@@ -297,7 +298,7 @@
   gap: 1px;
   isolation: isolate;
   max-width: 1220px;
-  min-height: min(780px, calc(100vh - 60px));
+  min-height: min(780px, calc(100dvh - 60px));
   overflow: hidden;
   padding: 1px;
   position: relative;
@@ -356,7 +357,7 @@
 
 .visualPanel {
   background: #063832;
-  min-height: 660px;
+  min-height: clamp(480px, 80dvh, 660px);
   overflow: hidden;
 }
 
@@ -875,6 +876,10 @@
     padding: 94px 18px 24px;
   }
 
+  .authFrame {
+    min-height: auto;
+  }
+
   .homeLink {
     left: 18px;
     top: 18px;
@@ -965,4 +970,57 @@
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* Keep controls and supporting panels aligned with the dark page surface. */
+.dark .authFrame,
+.dark .formPanel,
+.dark .homeLink,
+.dark .secondaryButton,
+.dark .demoButton,
+.dark .roleButton {
+  background: linear-gradient(145deg, rgba(16, 42, 39, .96), rgba(7, 22, 21, .94));
+  border-color: rgba(127, 255, 202, .24);
+  color: var(--ink);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+
+.dark .visualPanel {
+  background: #063832;
+  border-color: rgba(127, 255, 202, .18);
+}
+
+.dark .field input,
+.dark .field select {
+  background: rgba(9, 31, 29, .96);
+  border-color: rgba(127, 255, 202, .24);
+  color: var(--ink);
+}
+
+.dark .field input:focus,
+.dark .field select:focus {
+  background: rgba(12, 39, 36, .98);
+}
+
+.dark .demoBlock {
+  border-top-color: rgba(127, 255, 202, .24);
+}
+
+.dark .switchText a,
+.dark .checkLabel a {
+  color: #7cffc7;
+}
+
+.dark .error {
+  background: rgba(127, 29, 29, .3);
+  border-color: rgba(255, 180, 168, .34);
+}
+
+.dark .success {
+  background: rgba(6, 78, 59, .34);
+  border-color: rgba(148, 247, 189, .32);
+}
+
+.dark .stepTrack span {
+  background: rgba(127, 255, 202, .16);
 }

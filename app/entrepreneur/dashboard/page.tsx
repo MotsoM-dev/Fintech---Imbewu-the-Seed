@@ -22,7 +22,7 @@ export default function AccountDashboard() {
 
   return (
     <>
-      {showRegistrationModal ? <RegistrationSetup variant="modal" onClose={() => setShowRegistrationModal(false)} /> : null}
+      {showRegistrationModal ? <RegistrationSetup variant="card" onClose={() => setShowRegistrationModal(false)} /> : null}
       <PageHero
         eyebrow="Welcome back"
         title={`Welcome back, ${displayName}. Let’s pick up where we left off...`}
