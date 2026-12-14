@@ -45,14 +45,6 @@ const slides = [
   },
 ];
 
-function LeafIcon() {
-  return (
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M12 21v-9M12 15C5 15 3 10 3 4c7 0 9 4 9 11Zm0-3c0-6 4-9 9-9 0 6-3 9-9 9Z" />
-    </svg>
-  );
-}
-
 export function AuthShell({ children, mode }: { children: ReactNode; mode: "signin" | "signup" }) {
   const [activeSlide, setActiveSlide] = useState(0);
   const { theme, toggleTheme } = useTheme();
@@ -83,7 +75,7 @@ export function AuthShell({ children, mode }: { children: ReactNode; mode: "sign
         <span />
       </div>
       <Link href="/" className={s.homeLink} aria-label="Back to Imbewu home">
-        <span><LeafIcon /></span>imbewu<b>.</b>
+        <Image src="/imbewu-logo.png" alt="Imbewu" width={180} height={58} priority className={s.homeLogo} />
       </Link>
       <button className={s.themeToggle} type="button" onClick={toggleTheme} aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}>
         {theme === "light" ? "Dark" : "Light"}
@@ -129,7 +121,7 @@ export function AuthShell({ children, mode }: { children: ReactNode; mode: "sign
 export function AuthLogo() {
   return (
     <div className={s.logoMark} aria-hidden="true">
-      <LeafIcon />
+      <Image src="/imbewu-icon.png" alt="" width={58} height={58} className={s.logoMarkImage} />
     </div>
   );
 }

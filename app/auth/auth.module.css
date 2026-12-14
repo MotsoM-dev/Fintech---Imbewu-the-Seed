@@ -1,22 +1,22 @@
 .authPage {
-  --bg: #f2fff8;
+  --bg: #eff8ff;
   --surface: rgba(255, 255, 255, 0.68);
-  --solid: #fbfffc;
-  --ink: #092f2d;
-  --muted: #5b7770;
-  --line: rgba(9, 95, 75, 0.18);
-  --blue: #0876ff;
-  --green: #08a66e;
-  --aqua: #26d7c9;
-  --mint: #96ffd0;
+  --solid: #f7fcff;
+  --ink: #0b3153;
+  --muted: #567987;
+  --line: rgba(11, 105, 94, 0.18);
+  --blue: #69c1ff;
+  --green: #0b695e;
+  --aqua: #11d5ad;
+  --mint: #baff12;
   --danger: #b42318;
-  --success: #067647;
+  --success: #0b695e;
   background:
-    radial-gradient(circle at 20% 12%, rgba(111, 255, 209, 0.4), transparent 26%),
-    radial-gradient(circle at 80% 18%, rgba(8, 118, 255, 0.32), transparent 30%),
-    radial-gradient(circle at 52% 90%, rgba(8, 166, 110, 0.26), transparent 36%),
-    linear-gradient(135deg, rgba(8, 118, 255, 0.12), transparent 32%),
-    linear-gradient(45deg, transparent 56%, rgba(8, 166, 110, 0.2)),
+    radial-gradient(circle at 20% 12%, rgba(186, 255, 18, 0.26), transparent 26%),
+    radial-gradient(circle at 80% 18%, rgba(105, 193, 255, 0.3), transparent 30%),
+    radial-gradient(circle at 52% 90%, rgba(17, 213, 173, 0.24), transparent 36%),
+    linear-gradient(135deg, rgba(105, 193, 255, 0.12), transparent 32%),
+    linear-gradient(45deg, transparent 56%, rgba(11, 105, 94, 0.2)),
     var(--bg);
   color: var(--ink);
   display: grid;
@@ -33,31 +33,31 @@
 }
 
 .dark {
-  --bg: #05110f;
-  --surface: rgba(15, 43, 39, 0.78);
-  --solid: #102a27;
-  --ink: #f1fff8;
-  --muted: #b7d9cf;
-  --line: rgba(127, 255, 202, 0.24);
-  --blue: #65b7ff;
-  --green: #42e59a;
-  --aqua: #35e4d0;
-  --mint: #b9ffd9;
+  --bg: #071e35;
+  --surface: rgba(11, 49, 83, 0.78);
+  --solid: #0a3450;
+  --ink: #f4fbff;
+  --muted: #a8c2d1;
+  --line: rgba(105, 193, 255, 0.24);
+  --blue: #69c1ff;
+  --green: #11d5ad;
+  --aqua: #11d5ad;
+  --mint: #baff12;
   --danger: #ffb4a8;
-  --success: #94f7bd;
+  --success: #11d5ad;
   color-scheme: dark;
   background:
-    radial-gradient(circle at 20% 12%, rgba(53, 228, 208, 0.22), transparent 28%),
-    radial-gradient(circle at 80% 18%, rgba(101, 183, 255, 0.2), transparent 32%),
-    radial-gradient(circle at 52% 90%, rgba(66, 229, 154, 0.18), transparent 38%),
-    linear-gradient(135deg, rgba(101, 183, 255, 0.1), transparent 34%),
-    linear-gradient(45deg, transparent 56%, rgba(255, 205, 92, 0.08)),
+    radial-gradient(circle at 20% 12%, rgba(17, 213, 173, 0.22), transparent 28%),
+    radial-gradient(circle at 80% 18%, rgba(105, 193, 255, 0.2), transparent 32%),
+    radial-gradient(circle at 52% 90%, rgba(186, 255, 18, 0.12), transparent 38%),
+    linear-gradient(135deg, rgba(105, 193, 255, 0.1), transparent 34%),
+    linear-gradient(45deg, transparent 56%, rgba(186, 255, 18, 0.08)),
     var(--bg);
 }
 
 .dark .ambientField span {
-  background: linear-gradient(135deg, rgba(185, 255, 217, 0.12), rgba(101, 183, 255, 0.08));
-  border-color: rgba(185, 255, 217, 0.16);
+  background: linear-gradient(135deg, rgba(186, 255, 18, 0.12), rgba(105, 193, 255, 0.08));
+  border-color: rgba(186, 255, 18, 0.16);
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
 }
 
@@ -66,7 +66,7 @@
 .dark .secondaryButton,
 .dark .demoButton,
 .dark .roleButton {
-  background: linear-gradient(145deg, rgba(16, 42, 39, 0.94), rgba(7, 22, 21, 0.9));
+  background: linear-gradient(145deg, rgba(11, 49, 83, 0.94), rgba(6, 24, 43, 0.9));
   border-color: var(--line);
   color: var(--ink);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
@@ -74,18 +74,18 @@
 
 .dark .field input,
 .dark .field select {
-  background: rgba(9, 31, 29, 0.92);
-  border-color: rgba(127, 255, 202, 0.24);
+  background: rgba(7, 30, 53, 0.92);
+  border-color: rgba(105, 193, 255, 0.24);
   color: var(--ink);
 }
 
 .dark .field input::placeholder {
-  color: rgba(183, 217, 207, 0.72);
+  color: rgba(168, 194, 209, 0.72);
 }
 
 .dark .field input:focus,
 .dark .field select:focus {
-  background: rgba(12, 39, 36, 0.98);
+  background: rgba(10, 52, 80, 0.98);
   border-color: var(--green);
 }
 
@@ -95,8 +95,8 @@
 }
 
 .dark .success {
-  background: rgba(6, 78, 59, 0.3);
-  border-color: rgba(148, 247, 189, 0.32);
+  background: rgba(17, 213, 173, 0.16);
+  border-color: rgba(186, 255, 18, 0.28);
 }
 
 .themeToggle {
@@ -104,7 +104,7 @@
   backdrop-filter: blur(22px);
   border: 1px solid var(--line);
   border-radius: 999px;
-  box-shadow: 0 18px 52px rgba(5, 72, 66, 0.14);
+  box-shadow: 0 18px 52px rgba(11, 49, 83, 0.14);
   color: var(--ink);
   cursor: pointer;
   font-weight: 900;
@@ -117,7 +117,7 @@
 }
 
 .dark .themeToggle {
-  background: rgba(16, 42, 39, 0.9);
+  background: rgba(11, 49, 83, 0.9);
   color: var(--ink);
   box-shadow: 0 18px 52px rgba(0, 0, 0, 0.32);
 }
@@ -125,7 +125,7 @@
 .authPage:before {
   animation: auroraShift 20s ease-in-out infinite;
   background:
-    conic-gradient(from 20deg at 50% 50%, rgba(8, 118, 255, 0.25), rgba(38, 215, 201, 0.12), rgba(8, 166, 110, 0.25), rgba(150, 255, 208, 0.14), rgba(8, 118, 255, 0.25));
+    conic-gradient(from 20deg at 50% 50%, rgba(105, 193, 255, 0.25), rgba(17, 213, 173, 0.12), rgba(11, 105, 94, 0.25), rgba(186, 255, 18, 0.14), rgba(105, 193, 255, 0.25));
   border-radius: 48% 52% 45% 55%;
   content: "";
   filter: blur(42px);
@@ -140,7 +140,7 @@
 
 .authPage:after {
   animation: drift 14s ease-in-out infinite;
-  background: conic-gradient(from 90deg, rgba(8, 118, 255, 0.32), rgba(38, 215, 201, 0.18), rgba(8, 166, 110, 0.28), rgba(8, 118, 255, 0.32));
+  background: conic-gradient(from 90deg, rgba(105, 193, 255, 0.32), rgba(17, 213, 173, 0.18), rgba(11, 105, 94, 0.28), rgba(105, 193, 255, 0.32));
   border-radius: 42% 58% 48% 52%;
   content: "";
   filter: blur(18px);
@@ -167,10 +167,10 @@
 .ambientField span {
   animation: floatChip 12s ease-in-out infinite;
   backdrop-filter: blur(12px);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.38), rgba(150, 255, 208, 0.14));
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.38), rgba(186, 255, 18, 0.12));
   border: 1px solid rgba(255, 255, 255, 0.34);
   border-radius: 18px;
-  box-shadow: 0 18px 48px rgba(7, 87, 76, 0.12);
+  box-shadow: 0 18px 48px rgba(11, 49, 83, 0.12);
   height: 76px;
   position: absolute;
   width: 76px;
@@ -233,8 +233,8 @@
 
 .waveField span {
   animation: waveDrift 16s ease-in-out infinite;
-  border: 1px solid rgba(8, 166, 110, 0.16);
-  border-left-color: rgba(8, 118, 255, 0.24);
+  border: 1px solid rgba(17, 213, 173, 0.16);
+  border-left-color: rgba(105, 193, 255, 0.24);
   border-radius: 50%;
   height: 720px;
   left: 50%;
@@ -262,7 +262,7 @@
   backdrop-filter: blur(22px);
   border: 1px solid var(--line);
   border-radius: 999px;
-  box-shadow: 0 18px 52px rgba(5, 72, 66, 0.14);
+  box-shadow: 0 18px 52px rgba(11, 49, 83, 0.14);
   display: inline-flex;
   font-size: 28px;
   font-weight: 900;
@@ -276,24 +276,19 @@
   z-index: 20;
 }
 
-.homeLink span {
-  color: var(--green);
-  display: grid;
-  place-items: center;
-}
-
-.homeLink b {
-  color: var(--green);
-  margin-left: -6px;
+.homeLogo {
+  display: block;
+  height: auto;
+  width: 180px;
 }
 
 .authFrame {
   animation: borderSpin 5.5s linear infinite, frameRise 0.7s ease both;
   background:
     conic-gradient(from var(--angle), transparent 0 8%, var(--blue) 12%, var(--aqua) 28%, var(--green) 44%, var(--mint) 58%, transparent 70% 100%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(150, 255, 208, 0.2));
+    linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(186, 255, 18, 0.16));
   border-radius: 34px;
-  box-shadow: 0 36px 110px rgba(6, 71, 66, 0.26);
+  box-shadow: 0 36px 110px rgba(11, 49, 83, 0.26);
   display: grid;
   gap: 1px;
   isolation: isolate;
@@ -307,19 +302,12 @@
 }
 
 .authFrame:before {
-  animation: glassSweep 7s ease-in-out infinite;
-  background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.22), transparent 48%);
-  content: "";
-  inset: 1px;
-  pointer-events: none;
-  position: absolute;
-  translate: -80% 0;
-  z-index: 1;
+  display: none;
 }
 
 .authFrame:after {
   animation: pulseGlow 4.8s ease-in-out infinite;
-  background: radial-gradient(circle, rgba(150, 255, 208, 0.42), transparent 68%);
+  background: radial-gradient(circle, rgba(186, 255, 18, 0.3), transparent 68%);
   content: "";
   filter: blur(18px);
   height: 220px;
@@ -356,7 +344,7 @@
 }
 
 .visualPanel {
-  background: #063832;
+  background: #0b554d;
   min-height: clamp(480px, 80dvh, 660px);
   overflow: hidden;
 }
@@ -382,9 +370,8 @@
 
 .visualPanel:after {
   background:
-    linear-gradient(115deg, transparent 18%, rgba(255, 255, 255, 0.08), transparent 40%),
-    linear-gradient(180deg, rgba(2, 18, 16, 0.26) 0%, rgba(2, 18, 16, 0.48) 42%, rgba(1, 15, 13, 0.82) 100%),
-    linear-gradient(110deg, rgba(8, 118, 255, 0.22), rgba(8, 166, 110, 0.28));
+    linear-gradient(180deg, rgba(7, 30, 53, 0.26) 0%, rgba(7, 30, 53, 0.48) 42%, rgba(6, 24, 43, 0.82) 100%),
+    linear-gradient(110deg, rgba(105, 193, 255, 0.22), rgba(17, 213, 173, 0.28));
   content: "";
   inset: 0;
   position: absolute;
@@ -393,11 +380,11 @@
 .visualGlass {
   animation: glassFloat 7s ease-in-out infinite;
   backdrop-filter: blur(24px);
-  background: rgba(4, 32, 29, 0.7);
+  background: rgba(7, 30, 53, 0.7);
   border: 1px solid rgba(229, 255, 246, 0.28);
   border-radius: 26px;
   bottom: 26px;
-  color: #f3fff9;
+  color: #f4fbff;
   left: 26px;
   padding: 28px;
   position: absolute;
@@ -406,7 +393,7 @@
 }
 
 .visualGlass span {
-  color: #a8ffdc;
+  color: #baff12;
   display: block;
   font-size: 12px;
   font-weight: 900;
@@ -424,7 +411,7 @@
 }
 
 .visualGlass p {
-  color: rgba(244, 255, 249, 0.9);
+  color: rgba(244, 251, 255, 0.9);
   font-size: 17px;
   line-height: 1.55;
   margin: 0;
@@ -459,7 +446,7 @@
 .formPanel {
   align-items: center;
   background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(240, 255, 248, 0.66)),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(239, 250, 247, 0.66)),
     rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(28px);
   display: flex;
@@ -488,15 +475,22 @@
 
 .logoMark {
   align-items: center;
-  background: linear-gradient(135deg, var(--blue), var(--aqua), var(--green));
-  border-radius: 20px;
-  box-shadow: 0 18px 42px rgba(8, 118, 255, 0.18);
-  color: #fff;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 14px 32px rgba(11, 49, 83, 0.14);
   display: flex;
-  height: 58px;
+  height: 52px;
   justify-content: center;
   margin-bottom: 24px;
-  width: 58px;
+  overflow: hidden;
+  width: 52px;
+}
+
+.logoMarkImage {
+  display: block;
+  height: 52px;
+  object-fit: contain;
+  width: 52px;
 }
 
 .kicker {
@@ -551,7 +545,7 @@
 .field input,
 .field select {
   background: rgba(255, 255, 255, 0.76);
-  border: 1px solid rgba(9, 95, 75, 0.18);
+  border: 1px solid rgba(11, 105, 94, 0.18);
   border-radius: 18px;
   color: var(--ink);
   font-size: 16px;
@@ -566,7 +560,7 @@
 .field select:focus {
   background: #fff;
   border-color: var(--green);
-  box-shadow: 0 0 0 5px rgba(8, 166, 110, 0.12);
+  box-shadow: 0 0 0 5px rgba(17, 213, 173, 0.14);
 }
 
 .submitButton,
@@ -586,7 +580,7 @@
 .submitButton {
   background: linear-gradient(110deg, var(--blue), var(--aqua), var(--green));
   border: 0;
-  box-shadow: 0 18px 42px rgba(8, 118, 255, 0.22);
+  box-shadow: 0 18px 42px rgba(105, 193, 255, 0.22);
   color: #fff;
   font-size: 16px;
   padding: 0 20px;
@@ -630,8 +624,8 @@
 }
 
 .success {
-  background: rgba(232, 255, 242, 0.84);
-  border: 1px solid rgba(6, 118, 71, 0.2);
+  background: rgba(231, 255, 248, 0.84);
+  border: 1px solid rgba(11, 105, 94, 0.2);
   color: var(--success);
 }
 
@@ -686,7 +680,7 @@
 
 .switchText a,
 .checkLabel a {
-  color: #04775b;
+  color: #0b695e;
   font-weight: 900;
 }
 
@@ -706,7 +700,7 @@
 
 .roleIcon {
   align-items: center;
-  background: linear-gradient(135deg, rgba(8, 118, 255, 0.14), rgba(8, 166, 110, 0.18));
+  background: linear-gradient(135deg, rgba(105, 193, 255, 0.18), rgba(17, 213, 173, 0.18));
   border-radius: 16px;
   display: flex;
   height: 44px;
@@ -733,7 +727,7 @@
 }
 
 .stepTrack span {
-  background: rgba(9, 95, 75, 0.12);
+  background: rgba(11, 105, 94, 0.12);
   border-radius: 999px;
   height: 8px;
 }
@@ -915,6 +909,10 @@
     padding: 11px 15px 11px 12px;
   }
 
+  .homeLogo {
+    width: 150px;
+  }
+
   .authFrame {
     border-radius: 28px;
   }
@@ -979,36 +977,36 @@
 .dark .secondaryButton,
 .dark .demoButton,
 .dark .roleButton {
-  background: linear-gradient(145deg, rgba(16, 42, 39, .96), rgba(7, 22, 21, .94));
-  border-color: rgba(127, 255, 202, .24);
+  background: linear-gradient(145deg, rgba(11, 49, 83, .96), rgba(6, 24, 43, .94));
+  border-color: rgba(105, 193, 255, .24);
   color: var(--ink);
   box-shadow: 0 24px 70px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .06);
 }
 
 .dark .visualPanel {
-  background: #063832;
-  border-color: rgba(127, 255, 202, .18);
+  background: #0b554d;
+  border-color: rgba(105, 193, 255, .18);
 }
 
 .dark .field input,
 .dark .field select {
-  background: rgba(9, 31, 29, .96);
-  border-color: rgba(127, 255, 202, .24);
+  background: rgba(7, 30, 53, .96);
+  border-color: rgba(105, 193, 255, .24);
   color: var(--ink);
 }
 
 .dark .field input:focus,
 .dark .field select:focus {
-  background: rgba(12, 39, 36, .98);
+  background: rgba(10, 52, 80, .98);
 }
 
 .dark .demoBlock {
-  border-top-color: rgba(127, 255, 202, .24);
+  border-top-color: rgba(105, 193, 255, .24);
 }
 
 .dark .switchText a,
 .dark .checkLabel a {
-  color: #7cffc7;
+  color: #baff12;
 }
 
 .dark .error {
@@ -1017,10 +1015,10 @@
 }
 
 .dark .success {
-  background: rgba(6, 78, 59, .34);
-  border-color: rgba(148, 247, 189, .32);
+  background: rgba(17, 213, 173, .18);
+  border-color: rgba(186, 255, 18, .28);
 }
 
 .dark .stepTrack span {
-  background: rgba(127, 255, 202, .16);
+  background: rgba(105, 193, 255, .16);
 }
