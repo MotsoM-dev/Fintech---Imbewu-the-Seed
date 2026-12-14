@@ -1,0 +1,51 @@
+<svg width="920" height="600" viewBox="0 0 920 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shell" x1="90" y1="40" x2="870" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#0C5260"/><stop offset="0.55" stop-color="#082F4D"/><stop offset="1" stop-color="#071B35"/></linearGradient>
+    <linearGradient id="metric" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".12"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".035"/></linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#11D5AD"/><stop offset="1" stop-color="#BAFF12"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#69C1FF"/><stop offset="1" stop-color="#11D5AD"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#000" flood-opacity=".28"/></filter>
+  </defs>
+  <rect x="8" y="8" width="904" height="584" rx="28" fill="url(#shell)" stroke="#FFFFFF" stroke-opacity=".22"/>
+  <rect x="9" y="9" width="112" height="582" rx="27" fill="#061A2D" fill-opacity=".75"/>
+  <path d="M121 40V560" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <rect x="38" y="37" width="42" height="42" rx="13" fill="#BAFF12"/>
+  <path d="M59 68C51 63 50 54 55 47C62 49 66 56 64 63C63 65 61 67 59 68Z" fill="#0B3153"/><path d="M59 68C61 59 66 54 73 53C73 61 68 67 59 68Z" fill="#0B3153"/><path d="M59 67V72" stroke="#0B3153" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#7295A8"><rect x="47" y="126" width="24" height="3" rx="1.5"/><rect x="47" y="134" width="17" height="3" rx="1.5"/><circle cx="59" cy="190" r="11" fill="none" stroke="#7295A8" stroke-width="2"/><path d="M48 221h22M48 229h17" stroke="#7295A8" stroke-width="2" stroke-linecap="round"/><path d="M49 271h20M49 279h14" stroke="#7295A8" stroke-width="2" stroke-linecap="round"/><circle cx="59" cy="335" r="10" fill="none" stroke="#7295A8" stroke-width="2"/></g>
+  <circle cx="59" cy="190" r="19" fill="#BAFF12" fill-opacity=".1"/><path d="M54 190h10M59 185v10" stroke="#BAFF12" stroke-width="2" stroke-linecap="round"/>
+  <path d="M59 536v22" stroke="#7295A8" stroke-width="2" stroke-linecap="round"/><circle cx="59" cy="515" r="9" fill="none" stroke="#7295A8" stroke-width="2"/>
+
+  <text x="155" y="52" font-family="Arial, sans-serif" font-size="10" letter-spacing="1.2" fill="#7295A8">MONDAY, 14 DECEMBER 2026</text>
+  <text x="155" y="82" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#F4FBF8">Business dashboard</text>
+  <circle cx="710" cy="73" r="5" fill="#11D5AD"/><text x="723" y="77" font-family="Arial, sans-serif" font-size="11" fill="#11D5AD">live</text>
+  <circle cx="826" cy="73" r="19" fill="#275873"/><text x="826" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#D9F2FF">LK</text>
+  <text x="155" y="124" font-family="Arial, sans-serif" font-size="12" fill="#A8C2D1">Welcome back, Lungi</text><text x="817" y="126" font-family="Arial, sans-serif" font-size="22" fill="#BAFF12">⌁</text>
+
+  <g filter="url(#shadow)">
+    <rect x="145" y="150" width="218" height="112" rx="15" fill="url(#metric)" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="165" y="177" font-family="Arial, sans-serif" font-size="9" letter-spacing="1" fill="#789CAF">PROFILE CLARITY</text>
+    <text x="165" y="220" font-family="Arial, sans-serif" font-size="37" font-weight="700" fill="#F4FBF8">68<tspan font-size="15" fill="#8AAEBF">%</tspan></text>
+    <rect x="165" y="239" width="178" height="6" rx="3" fill="#FFFFFF" fill-opacity=".12"/><rect x="165" y="239" width="121" height="6" rx="3" fill="url(#lime)"/><text x="165" y="257" font-family="Arial, sans-serif" font-size="9" fill="#8BB3C2">Growing steadily</text>
+
+    <rect x="376" y="150" width="198" height="112" rx="15" fill="url(#metric)" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="396" y="177" font-family="Arial, sans-serif" font-size="9" letter-spacing="1" fill="#789CAF">RECORDED TURNOVER</text>
+    <text x="396" y="220" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F4FBF8">R 24.8k</text><text x="396" y="246" font-family="Arial, sans-serif" font-size="10" fill="#11D5AD">↗ 18.6% this month</text>
+
+    <rect x="587" y="150" width="198" height="112" rx="15" fill="url(#metric)" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="607" y="177" font-family="Arial, sans-serif" font-size="9" letter-spacing="1" fill="#789CAF">READINESS SCORE</text>
+    <text x="607" y="220" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#F4FBF8">82<tspan font-size="14" fill="#8AAEBF">/100</tspan></text><text x="607" y="246" font-family="Arial, sans-serif" font-size="10" fill="#11D5AD">Strong momentum</text>
+  </g>
+
+  <rect x="145" y="280" width="398" height="278" rx="17" fill="#0A3150" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <text x="168" y="311" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.1" fill="#86A8B8">BUSINESS ACTIVITY</text><text x="465" y="311" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#BAFF12">Last 30 days⌄</text>
+  <path d="M168 354H520M168 400H520M168 446H520M168 492H520" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <g opacity=".95"><rect x="177" y="447" width="16" height="43" rx="4" fill="url(#bar)"/><rect x="207" y="426" width="16" height="64" rx="4" fill="url(#bar)"/><rect x="237" y="439" width="16" height="51" rx="4" fill="url(#bar)"/><rect x="267" y="408" width="16" height="82" rx="4" fill="url(#bar)"/><rect x="297" y="420" width="16" height="70" rx="4" fill="url(#bar)"/><rect x="327" y="384" width="16" height="106" rx="4" fill="url(#bar)"/><rect x="357" y="402" width="16" height="88" rx="4" fill="url(#bar)"/><rect x="387" y="366" width="16" height="124" rx="4" fill="url(#bar)"/><rect x="417" y="390" width="16" height="100" rx="4" fill="url(#bar)"/><rect x="447" y="350" width="16" height="140" rx="4" fill="url(#bar)"/><rect x="477" y="374" width="16" height="116" rx="4" fill="url(#bar)"/></g>
+  <path d="M177 430C230 411 245 429 282 397C318 367 349 399 388 361C426 324 450 353 493 319" stroke="#BAFF12" stroke-width="2" fill="none" opacity=".85"/>
+  <text x="168" y="518" font-family="Arial, sans-serif" font-size="8" fill="#67889B">01 Dec</text><text x="333" y="518" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#67889B">15 Dec</text><text x="520" y="518" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#67889B">30 Dec</text>
+
+  <rect x="558" y="280" width="227" height="278" rx="17" fill="#0A3150" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <text x="580" y="311" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.1" fill="#86A8B8">NEXT MOVES</text><text x="760" y="311" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#BAFF12">View all</text>
+  <circle cx="582" cy="356" r="4" fill="#BAFF12"/><text x="597" y="354" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#D8EDF4">Strengthen your profile</text><text x="597" y="370" font-family="Arial, sans-serif" font-size="9" fill="#789CAF">Add two more business details</text><text x="755" y="361" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#BAFF12">›</text><path d="M580 389H765" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <circle cx="582" cy="423" r="4" fill="#69C1FF"/><text x="597" y="421" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#D8EDF4">New opportunity nearby</text><text x="597" y="437" font-family="Arial, sans-serif" font-size="9" fill="#789CAF">1 match needs your review</text><text x="755" y="428" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#BAFF12">›</text><path d="M580 456H765" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <circle cx="582" cy="490" r="4" fill="#11D5AD"/><text x="597" y="488" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#D8EDF4">Record today&apos;s activity</text><text x="597" y="504" font-family="Arial, sans-serif" font-size="9" fill="#789CAF">Keep your story current</text><text x="755" y="495" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#BAFF12">›</text>
+</svg>
